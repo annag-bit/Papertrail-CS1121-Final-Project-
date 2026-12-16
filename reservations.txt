@@ -1,0 +1,4 @@
+# ISBN|BorrowerID (queue order, first line is first in line)
+9780553418026|B101
+9780553418026|B102
+9780441013593|B103

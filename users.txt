@@ -1,0 +1,7 @@
+# ID|Name|Email|Role|Password (demo project only)
+L001|Library Administrator|admin@papertrail.local|librarian|admin123
+B100|Alex Morgan|alex@example.com|reader|reader123
+B101|Jamie Lee|jamie@example.com|reader|reader123
+B102|Taylor Smith|taylor@example.com|reader|reader123
+B103|Jordan Rivera|jordan@example.com|reader|reader123
+B104|Casey Brown|casey@example.com|reader|reader123

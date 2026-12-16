@@ -1,0 +1,16 @@
+
+# Compiled programs
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Debug and build files
+*.pdb
+*.ilk
+*.log
+
+# VS Code settings
+.vscode/
