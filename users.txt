@@ -1,4 +1,5 @@
 # ID|Name|Email|Role|Password (demo project only)
+6767|anna|g.annap@yahoo.com|reader|anna67
 L001|Library Administrator|admin@papertrail.local|librarian|admin123
 B100|Alex Morgan|alex@example.com|reader|reader123
 B101|Jamie Lee|jamie@example.com|reader|reader123

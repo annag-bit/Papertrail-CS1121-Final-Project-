@@ -3,11 +3,11 @@
 9780439064866|Harry Potter and the Chamber of Secrets|J.K. Rowling|Fantasy|1998|1||0
 9780553418026|The Martian|Andy Weir|Science Fiction|2014|1||0
 9780618640157|The Lord of the Rings|J.R.R. Tolkien|Fantasy|1954|1||0
-9780544003415|The Hobbit|J.R.R. Tolkien|Fantasy|1937|0|B100|0
+9780544003415|The Hobbit|J.R.R. Tolkien|Fantasy|1937|1||0
 9781416975861|Catching Fire|Suzanne Collins|Young Adult|2009|1||0
 9780743273565|The Great Gatsby|F. Scott Fitzgerald|Classic|1925|1||0
 9780307887443|The Girl with the Dragon Tattoo|Stieg Larsson|Mystery|2005|1||0
 9780439139601|Harry Potter and the Goblet of Fire|J.K. Rowling|Fantasy|2000|1||0
 9780307949486|The Girl Who Played with Fire|Stieg Larsson|Mystery|2006|1||0
-9780439023481|The Hunger Games|Suzanne Collins|Young Adult|2008|1||0
+9780439023481|The Hunger Games|Suzanne Collins|Young Adult|2008|0|6767|1
 9780441013593|Dune|Frank Herbert|Science Fiction|1965|1||0
