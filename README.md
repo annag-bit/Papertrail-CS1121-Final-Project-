@@ -41,7 +41,7 @@ Premade account logins to begin:
 The first account listed in a librarian account while the rest are reader accounts
 
 ID          Password
-------------------------
+=====================
 L001        admin123
 B100        reader123
 B101        reader123
